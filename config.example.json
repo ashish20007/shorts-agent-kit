@@ -1,0 +1,16 @@
+{
+  "data_dir": "data",
+  "queue_dir": "queue",
+  "cover_font": "C:/Windows/Fonts/impact.ttf",
+  "pages": {
+    "history_shorts": {
+      "yt": "UCxxxxxxxxxxxxxxxxxxxxxx",
+      "niche": "dark history facts",
+      "brand": "calm narrator, gold accents",
+      "slot": "19:30",
+      "color": [226, 186, 110],
+      "queries": ["dark history facts shorts", "ancient history mystery shorts", "history you didn't learn in school shorts"],
+      "caption_footer": "Follow for a new story every day."
+    }
+  }
+}
